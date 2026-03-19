@@ -1,0 +1,1748 @@
+{
+  "nodes": [
+    {
+      "node_type": "sentence",
+      "text": "La Société Générale propose un crédit immobilier à taux fixe de 3,8% sur 20 ans.",
+      "domain": "produits",
+      "criticite": "faible",
+      "id": "s_0"
+    },
+    {
+      "node_type": "sentence",
+      "text": "BNP Paribas a lancé un livret d'épargne entreprise avec un taux boosté à 4% pendant 3 mois.",
+      "domain": "produits",
+      "criticite": "faible",
+      "id": "s_1"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Le Crédit Agricole offre une assurance-vie multisupport combinant fonds euros et unités de compte.",
+      "domain": "produits",
+      "criticite": "faible",
+      "id": "s_2"
+    },
+    {
+      "node_type": "sentence",
+      "text": "La Banque Postale a introduit un compte courant sans frais pour les étudiants boursiers.",
+      "domain": "produits",
+      "criticite": "faible",
+      "id": "s_3"
+    },
+    {
+      "node_type": "sentence",
+      "text": "ING Direct propose un compte d'épargne en ligne sans plafond et sans frais de gestion.",
+      "domain": "produits",
+      "criticite": "faible",
+      "id": "s_4"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Boursorama a développé un service de bourse en ligne avec des frais de courtage à 0,5%.",
+      "domain": "produits",
+      "criticite": "faible",
+      "id": "s_5"
+    },
+    {
+      "node_type": "sentence",
+      "text": "LCL commercialise une carte bancaire premium incluant une assurance voyage et une conciergerie.",
+      "domain": "produits",
+      "criticite": "faible",
+      "id": "s_6"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Hello Bank offre un découvert autorisé pouvant atteindre 1500 euros sans frais supplémentaires.",
+      "domain": "produits",
+      "criticite": "faible",
+      "id": "s_7"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Le comité de risque a identifié une exposition excessive au risque de contrepartie sur les dérivés OTC.",
+      "domain": "risque",
+      "criticite": "haute",
+      "id": "s_8"
+    },
+    {
+      "node_type": "sentence",
+      "text": "La direction compliance a émis une alerte sur le non-respect des règles KYC pour 12 comptes corporate.",
+      "domain": "risque",
+      "criticite": "haute",
+      "id": "s_9"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Le ratio de liquidité LCR de la banque est tombé en dessous du seuil réglementaire de 100%.",
+      "domain": "risque",
+      "criticite": "haute",
+      "id": "s_10"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Une revue interne a révélé des lacunes dans la politique de gestion du risque opérationnel.",
+      "domain": "risque",
+      "criticite": "haute",
+      "id": "s_11"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Le département AML a détecté des transactions suspectes liées à un réseau de sociétés écrans en Europe de l'Est.",
+      "domain": "risque",
+      "criticite": "critique",
+      "id": "s_12"
+    },
+    {
+      "node_type": "sentence",
+      "text": "La filiale luxembourgeoise n'a pas respecté les obligations de déclaration FATCA auprès de l'IRS américain.",
+      "domain": "risque",
+      "criticite": "critique",
+      "id": "s_13"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Le conseil d'administration a approuvé un plan de redressement pour réduire le ratio NPL de 8% à 4%.",
+      "domain": "risque",
+      "criticite": "haute",
+      "id": "s_14"
+    },
+    {
+      "node_type": "sentence",
+      "text": "L'audit interne a relevé des faiblesses dans les contrôles de second niveau sur le trading de produits structurés.",
+      "domain": "risque",
+      "criticite": "haute",
+      "id": "s_15"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Jean Dupont, client premium depuis 15 ans, a transféré 200 000 euros vers un concurrent suite à une insatisfaction.",
+      "domain": "clients",
+      "criticite": "moyenne",
+      "id": "s_16"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Le segment des millennials représente désormais 38% des nouveaux comptes ouverts en ligne.",
+      "domain": "clients",
+      "criticite": "faible",
+      "id": "s_17"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Marie Laurent a contracté un prêt personnel de 25 000 euros pour financer la rénovation de son appartement.",
+      "domain": "clients",
+      "criticite": "faible",
+      "id": "s_18"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Le taux d'attrition des clients professionnels a augmenté de 12% au dernier trimestre.",
+      "domain": "clients",
+      "criticite": "moyenne",
+      "id": "s_19"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Les clients de la banque privée affichent un encours moyen de 2,3 millions d'euros en actifs sous gestion.",
+      "domain": "clients",
+      "criticite": "faible",
+      "id": "s_20"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Ahmed Benali a fait l'objet d'une procédure de surendettement après l'accumulation de trois crédits revolving.",
+      "domain": "clients",
+      "criticite": "moyenne",
+      "id": "s_21"
+    },
+    {
+      "node_type": "sentence",
+      "text": "La satisfaction client NPS a progressé de 7 points suite au déploiement du nouveau service de messagerie sécurisée.",
+      "domain": "clients",
+      "criticite": "faible",
+      "id": "s_22"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Une étude interne montre que 67% des clients utilisent l'application mobile au moins une fois par semaine.",
+      "domain": "clients",
+      "criticite": "faible",
+      "id": "s_23"
+    },
+    {
+      "node_type": "sentence",
+      "text": "La banque a émis une obligation verte de 500 millions d'euros à 7 ans pour financer des projets énergétiques.",
+      "domain": "marches",
+      "criticite": "moyenne",
+      "id": "s_24"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Le desk taux a pris une position longue sur les OAT françaises anticipant une baisse des taux directeurs de la BCE.",
+      "domain": "marches",
+      "criticite": "moyenne",
+      "id": "s_25"
+    },
+    {
+      "node_type": "sentence",
+      "text": "La volatilité implicite sur l'indice CAC 40 a atteint 28% suite aux tensions géopolitiques au Moyen-Orient.",
+      "domain": "marches",
+      "criticite": "haute",
+      "id": "s_26"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Un swap de taux d'intérêt a été conclu avec Airbus pour couvrir son exposition au risque de taux sur 10 ans.",
+      "domain": "marches",
+      "criticite": "moyenne",
+      "id": "s_27"
+    },
+    {
+      "node_type": "sentence",
+      "text": "La valeur du portefeuille de titrisation CLO a subi une décote de 15% en raison de la dégradation des sous-jacents.",
+      "domain": "marches",
+      "criticite": "haute",
+      "id": "s_28"
+    },
+    {
+      "node_type": "sentence",
+      "text": "La banque a structuré un produit à capital garanti indexé sur la performance du S&P 500 et du Nikkei.",
+      "domain": "marches",
+      "criticite": "moyenne",
+      "id": "s_29"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Les positions sur futures EUR/USD ont généré une perte de mark-to-market de 3,2 millions d'euros ce mois-ci.",
+      "domain": "marches",
+      "criticite": "haute",
+      "id": "s_30"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Le comité d'investissement a décidé de réduire l'exposition aux obligations high yield d'entreprises américaines.",
+      "domain": "marches",
+      "criticite": "haute",
+      "id": "s_31"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Une cyberattaque par ransomware a paralysé le système de paiements interbancaires pendant 6 heures.",
+      "domain": "incidents",
+      "criticite": "critique",
+      "id": "s_32"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Quinze faux conseillers bancaires ont orchestré une fraude au virement de 4,5 millions d'euros ciblant des retraités.",
+      "domain": "incidents",
+      "criticite": "critique",
+      "id": "s_33"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Un trader de la salle des marchés a dissimulé des positions perdantes représentant 18 millions d'euros d'exposition.",
+      "domain": "incidents",
+      "criticite": "critique",
+      "id": "s_34"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Une faille dans l'API de l'application mobile a exposé les données de 50 000 clients pendant 72 heures.",
+      "domain": "incidents",
+      "criticite": "critique",
+      "id": "s_35"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Un réseau de mule financière a utilisé des comptes dormants pour blanchir des fonds issus du trafic de stupéfiants.",
+      "domain": "incidents",
+      "criticite": "critique",
+      "id": "s_36"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Le système de scoring antifraude a généré 2 300 faux positifs en une semaine, bloquant des transactions légitimes.",
+      "domain": "incidents",
+      "criticite": "haute",
+      "id": "s_37"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Bâle IV impose un plancher de capital fondé sur les risques pondérés calculés selon l'approche standard.",
+      "domain": "reglementation",
+      "criticite": "haute",
+      "id": "s_38"
+    },
+    {
+      "node_type": "sentence",
+      "text": "La directive MiFID II oblige les banques à enregistrer toutes les communications liées aux ordres de bourse.",
+      "domain": "reglementation",
+      "criticite": "haute",
+      "id": "s_39"
+    },
+    {
+      "node_type": "sentence",
+      "text": "L'EBA a publié de nouvelles orientations sur la gestion du risque ESG dans les portefeuilles bancaires.",
+      "domain": "reglementation",
+      "criticite": "haute",
+      "id": "s_40"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Le règlement DORA contraint les établissements financiers à tester leur résilience opérationnelle chaque année.",
+      "domain": "reglementation",
+      "criticite": "haute",
+      "id": "s_41"
+    },
+    {
+      "node_type": "sentence",
+      "text": "La DGSF a infligé une amende de 12 millions d'euros à une banque régionale pour manquements à la lutte anti-blanchiment.",
+      "domain": "reglementation",
+      "criticite": "critique",
+      "id": "s_42"
+    },
+    {
+      "node_type": "sentence",
+      "text": "Le cadre IFRS 9 oblige les banques à provisionner les pertes de crédit attendues dès l'octroi du prêt.",
+      "domain": "reglementation",
+      "criticite": "haute",
+      "id": "s_43"
+    },
+    {
+      "node_type": "banque",
+      "raw": "la société générale",
+      "aliases": [],
+      "id": "la société générale"
+    },
+    {
+      "node_type": "taux",
+      "raw": "taux fixe",
+      "aliases": [],
+      "id": "taux fixe"
+    },
+    {
+      "node_type": "montant",
+      "raw": "8%",
+      "aliases": [
+        "3,8%",
+        "38%",
+        "28%"
+      ],
+      "id": "8%"
+    },
+    {
+      "node_type": "banque",
+      "raw": "banque",
+      "aliases": [
+        "bnp paribas",
+        "banque privée",
+        "la banque",
+        "banques",
+        "banque régionale"
+      ],
+      "id": "banque"
+    },
+    {
+      "node_type": "taux",
+      "raw": "taux boosté",
+      "aliases": [],
+      "id": "taux boosté"
+    },
+    {
+      "node_type": "montant",
+      "raw": "4%",
+      "aliases": [],
+      "id": "4%"
+    },
+    {
+      "node_type": "banque",
+      "raw": "le crédit agricole",
+      "aliases": [],
+      "id": "le crédit agricole"
+    },
+    {
+      "node_type": "montant",
+      "raw": "fonds euros",
+      "aliases": [],
+      "id": "fonds euros"
+    },
+    {
+      "node_type": "instrument financier",
+      "raw": "unités de compte",
+      "aliases": [],
+      "id": "unités de compte"
+    },
+    {
+      "node_type": "banque",
+      "raw": "la banque postale",
+      "aliases": [],
+      "id": "la banque postale"
+    },
+    {
+      "node_type": "personne",
+      "raw": "étudiants boursiers",
+      "aliases": [],
+      "id": "étudiants boursiers"
+    },
+    {
+      "node_type": "banque",
+      "raw": "ing direct",
+      "aliases": [],
+      "id": "ing direct"
+    },
+    {
+      "node_type": "banque",
+      "raw": "boursorama",
+      "aliases": [],
+      "id": "boursorama"
+    },
+    {
+      "node_type": "taux",
+      "raw": "0,5%",
+      "aliases": [],
+      "id": "0,5%"
+    },
+    {
+      "node_type": "banque",
+      "raw": "lcl",
+      "aliases": [],
+      "id": "lcl"
+    },
+    {
+      "node_type": "banque",
+      "raw": "hello bank",
+      "aliases": [],
+      "id": "hello bank"
+    },
+    {
+      "node_type": "montant",
+      "raw": "1500 euros",
+      "aliases": [
+        "200 000 euros",
+        "25 000 euros"
+      ],
+      "id": "1500 euros"
+    },
+    {
+      "node_type": "organisation de supervision",
+      "raw": "le comité de risque",
+      "aliases": [],
+      "id": "le comité de risque"
+    },
+    {
+      "node_type": "incident",
+      "raw": "exposition excessive",
+      "aliases": [],
+      "id": "exposition excessive"
+    },
+    {
+      "node_type": "risque",
+      "raw": "risque",
+      "aliases": [
+        "risque de contrepartie",
+        "risques pondérés"
+      ],
+      "id": "risque"
+    },
+    {
+      "node_type": "organisation de supervision",
+      "raw": "la direction compliance",
+      "aliases": [],
+      "id": "la direction compliance"
+    },
+    {
+      "node_type": "réglementation",
+      "raw": "kyc",
+      "aliases": [],
+      "id": "kyc"
+    },
+    {
+      "node_type": "réglementation",
+      "raw": "seuil réglementaire",
+      "aliases": [],
+      "id": "seuil réglementaire"
+    },
+    {
+      "node_type": "taux",
+      "raw": "100%",
+      "aliases": [],
+      "id": "100%"
+    },
+    {
+      "node_type": "organisation de supervision",
+      "raw": "le département aml",
+      "aliases": [],
+      "id": "le département aml"
+    },
+    {
+      "node_type": "banque",
+      "raw": "la filiale luxembourgeoise",
+      "aliases": [],
+      "id": "la filiale luxembourgeoise"
+    },
+    {
+      "node_type": "réglementation",
+      "raw": "fatca",
+      "aliases": [],
+      "id": "fatca"
+    },
+    {
+      "node_type": "organisation de supervision",
+      "raw": "irs américain",
+      "aliases": [],
+      "id": "irs américain"
+    },
+    {
+      "node_type": "organisation de supervision",
+      "raw": "le conseil d'administration",
+      "aliases": [],
+      "id": "le conseil d'administration"
+    },
+    {
+      "node_type": "instrument financier",
+      "raw": "npl",
+      "aliases": [],
+      "id": "npl"
+    },
+    {
+      "node_type": "réglementation",
+      "raw": "contrôles de second niveau",
+      "aliases": [],
+      "id": "contrôles de second niveau"
+    },
+    {
+      "node_type": "personne",
+      "raw": "jean dupont",
+      "aliases": [],
+      "id": "jean dupont"
+    },
+    {
+      "node_type": "incident",
+      "raw": "insatisfaction",
+      "aliases": [],
+      "id": "insatisfaction"
+    },
+    {
+      "node_type": "personne",
+      "raw": "marie laurent",
+      "aliases": [],
+      "id": "marie laurent"
+    },
+    {
+      "node_type": "instrument financier",
+      "raw": "prêt personnel",
+      "aliases": [],
+      "id": "prêt personnel"
+    },
+    {
+      "node_type": "taux",
+      "raw": "taux d'attrition",
+      "aliases": [],
+      "id": "taux d'attrition"
+    },
+    {
+      "node_type": "personne",
+      "raw": "les clients",
+      "aliases": [],
+      "id": "les clients"
+    },
+    {
+      "node_type": "montant",
+      "raw": "2,3 millions d'euros",
+      "aliases": [
+        "3,2 millions d'euros"
+      ],
+      "id": "2,3 millions d'euros"
+    },
+    {
+      "node_type": "personne",
+      "raw": "ahmed benali",
+      "aliases": [],
+      "id": "ahmed benali"
+    },
+    {
+      "node_type": "banque",
+      "raw": "nps",
+      "aliases": [],
+      "id": "nps"
+    },
+    {
+      "node_type": "personne",
+      "raw": "clients",
+      "aliases": [],
+      "id": "clients"
+    },
+    {
+      "node_type": "montant",
+      "raw": "18 millions d'euros",
+      "aliases": [
+        "500 millions d'euros",
+        "4,5 millions d'euros",
+        "12 millions d'euros"
+      ],
+      "id": "18 millions d'euros"
+    },
+    {
+      "node_type": "taux",
+      "raw": "desk taux",
+      "aliases": [],
+      "id": "desk taux"
+    },
+    {
+      "node_type": "banque",
+      "raw": "oat françaises",
+      "aliases": [],
+      "id": "oat françaises"
+    },
+    {
+      "node_type": "organisation de supervision",
+      "raw": "bce",
+      "aliases": [],
+      "id": "bce"
+    },
+    {
+      "node_type": "instrument financier",
+      "raw": "cac 40",
+      "aliases": [],
+      "id": "cac 40"
+    },
+    {
+      "node_type": "taux",
+      "raw": "taux d'intérêt",
+      "aliases": [],
+      "id": "taux d'intérêt"
+    },
+    {
+      "node_type": "banque",
+      "raw": "clo",
+      "aliases": [],
+      "id": "clo"
+    },
+    {
+      "node_type": "taux",
+      "raw": "15%",
+      "aliases": [],
+      "id": "15%"
+    },
+    {
+      "node_type": "produit financier",
+      "raw": "s&p 500",
+      "aliases": [],
+      "id": "s&p 500"
+    },
+    {
+      "node_type": "risque",
+      "raw": "perte de mark-to-market",
+      "aliases": [],
+      "id": "perte de mark-to-market"
+    },
+    {
+      "node_type": "organisation de supervision",
+      "raw": "le comité d'investissement",
+      "aliases": [],
+      "id": "le comité d'investissement"
+    },
+    {
+      "node_type": "incident",
+      "raw": "une cyberattaque",
+      "aliases": [],
+      "id": "une cyberattaque"
+    },
+    {
+      "node_type": "banque",
+      "raw": "système de paiements interbancaires",
+      "aliases": [],
+      "id": "système de paiements interbancaires"
+    },
+    {
+      "node_type": "personne",
+      "raw": "quinze faux conseillers bancaires",
+      "aliases": [],
+      "id": "quinze faux conseillers bancaires"
+    },
+    {
+      "node_type": "incident",
+      "raw": "fraude",
+      "aliases": [],
+      "id": "fraude"
+    },
+    {
+      "node_type": "personne",
+      "raw": "retraités",
+      "aliases": [],
+      "id": "retraités"
+    },
+    {
+      "node_type": "personne",
+      "raw": "un trader",
+      "aliases": [],
+      "id": "un trader"
+    },
+    {
+      "node_type": "incident",
+      "raw": "une faille",
+      "aliases": [],
+      "id": "une faille"
+    },
+    {
+      "node_type": "banque",
+      "raw": "un réseau de mule financière",
+      "aliases": [],
+      "id": "un réseau de mule financière"
+    },
+    {
+      "node_type": "instrument financier",
+      "raw": "comptes dormants",
+      "aliases": [],
+      "id": "comptes dormants"
+    },
+    {
+      "node_type": "montant",
+      "raw": "fonds",
+      "aliases": [],
+      "id": "fonds"
+    },
+    {
+      "node_type": "incident",
+      "raw": "trafic de stupéfiants",
+      "aliases": [],
+      "id": "trafic de stupéfiants"
+    },
+    {
+      "node_type": "réglementation",
+      "raw": "le système de scoring antifraude",
+      "aliases": [],
+      "id": "le système de scoring antifraude"
+    },
+    {
+      "node_type": "banque",
+      "raw": "bâle iv",
+      "aliases": [],
+      "id": "bâle iv"
+    },
+    {
+      "node_type": "réglementation",
+      "raw": "mifid ii",
+      "aliases": [],
+      "id": "mifid ii"
+    },
+    {
+      "node_type": "organisation de supervision",
+      "raw": "eba",
+      "aliases": [],
+      "id": "eba"
+    },
+    {
+      "node_type": "risque",
+      "raw": "esg",
+      "aliases": [],
+      "id": "esg"
+    },
+    {
+      "node_type": "banque",
+      "raw": "portefeuilles bancaires",
+      "aliases": [],
+      "id": "portefeuilles bancaires"
+    },
+    {
+      "node_type": "réglementation",
+      "raw": "le règlement dora",
+      "aliases": [],
+      "id": "le règlement dora"
+    },
+    {
+      "node_type": "banque",
+      "raw": "établissements financiers",
+      "aliases": [],
+      "id": "établissements financiers"
+    },
+    {
+      "node_type": "organisation de supervision",
+      "raw": "la dgsf",
+      "aliases": [],
+      "id": "la dgsf"
+    },
+    {
+      "node_type": "incident",
+      "raw": "manquements",
+      "aliases": [],
+      "id": "manquements"
+    },
+    {
+      "node_type": "réglementation",
+      "raw": "ifrs 9",
+      "aliases": [],
+      "id": "ifrs 9"
+    },
+    {
+      "node_type": "risque",
+      "raw": "pertes de crédit",
+      "aliases": [],
+      "id": "pertes de crédit"
+    }
+  ],
+  "edges": [
+    {
+      "source": "s_16",
+      "target": "s_33",
+      "relation": "semantically_similar",
+      "weight": 0.728927493095398
+    },
+    {
+      "source": "s_23",
+      "target": "s_35",
+      "relation": "semantically_similar",
+      "weight": 0.7818452715873718
+    },
+    {
+      "source": "s_30",
+      "target": "s_34",
+      "relation": "semantically_similar",
+      "weight": 0.749234676361084
+    },
+    {
+      "source": "s_32",
+      "target": "s_37",
+      "relation": "semantically_similar",
+      "weight": 0.7226825952529907
+    },
+    {
+      "source": "la société générale",
+      "target": "s_0",
+      "relation": "appears_in"
+    },
+    {
+      "source": "la société générale",
+      "target": "taux fixe",
+      "relation": "RELATED"
+    },
+    {
+      "source": "taux fixe",
+      "target": "s_0",
+      "relation": "appears_in"
+    },
+    {
+      "source": "taux fixe",
+      "target": "taux boosté",
+      "relation": "related_concept",
+      "weight": 0.847069263458252
+    },
+    {
+      "source": "taux fixe",
+      "target": "desk taux",
+      "relation": "related_concept",
+      "weight": 0.8301755785942078
+    },
+    {
+      "source": "taux fixe",
+      "target": "taux d'intérêt",
+      "relation": "related_concept",
+      "weight": 0.8293524980545044
+    },
+    {
+      "source": "8%",
+      "target": "s_0",
+      "relation": "appears_in"
+    },
+    {
+      "source": "8%",
+      "target": "s_14",
+      "relation": "appears_in"
+    },
+    {
+      "source": "8%",
+      "target": "s_17",
+      "relation": "appears_in"
+    },
+    {
+      "source": "8%",
+      "target": "s_26",
+      "relation": "appears_in"
+    },
+    {
+      "source": "8%",
+      "target": "taux fixe",
+      "relation": "RELATED"
+    },
+    {
+      "source": "8%",
+      "target": "la société générale",
+      "relation": "RELATED"
+    },
+    {
+      "source": "8%",
+      "target": "le conseil d'administration",
+      "relation": "RELATED"
+    },
+    {
+      "source": "8%",
+      "target": "npl",
+      "relation": "RELATED"
+    },
+    {
+      "source": "8%",
+      "target": "cac 40",
+      "relation": "RELATED"
+    },
+    {
+      "source": "8%",
+      "target": "4%",
+      "relation": "related_concept",
+      "weight": 0.8789166808128357
+    },
+    {
+      "source": "8%",
+      "target": "0,5%",
+      "relation": "related_concept",
+      "weight": 0.8204512596130371
+    },
+    {
+      "source": "8%",
+      "target": "15%",
+      "relation": "related_concept",
+      "weight": 0.8366875052452087
+    },
+    {
+      "source": "banque",
+      "target": "s_1",
+      "relation": "appears_in"
+    },
+    {
+      "source": "banque",
+      "target": "s_10",
+      "relation": "appears_in"
+    },
+    {
+      "source": "banque",
+      "target": "s_20",
+      "relation": "appears_in"
+    },
+    {
+      "source": "banque",
+      "target": "s_24",
+      "relation": "appears_in"
+    },
+    {
+      "source": "banque",
+      "target": "s_29",
+      "relation": "appears_in"
+    },
+    {
+      "source": "banque",
+      "target": "s_39",
+      "relation": "appears_in"
+    },
+    {
+      "source": "banque",
+      "target": "s_43",
+      "relation": "appears_in"
+    },
+    {
+      "source": "banque",
+      "target": "s_42",
+      "relation": "appears_in"
+    },
+    {
+      "source": "banque",
+      "target": "taux boosté",
+      "relation": "RELATED"
+    },
+    {
+      "source": "banque",
+      "target": "seuil réglementaire",
+      "relation": "RELATED"
+    },
+    {
+      "source": "banque",
+      "target": "les clients",
+      "relation": "RELATED"
+    },
+    {
+      "source": "banque",
+      "target": "s&p 500",
+      "relation": "RELATED"
+    },
+    {
+      "source": "banque",
+      "target": "la banque postale",
+      "relation": "related_concept",
+      "weight": 0.8271723389625549
+    },
+    {
+      "source": "banque",
+      "target": "hello bank",
+      "relation": "related_concept",
+      "weight": 0.8171135783195496
+    },
+    {
+      "source": "banque",
+      "target": "quinze faux conseillers bancaires",
+      "relation": "related_concept",
+      "weight": 0.8114743828773499
+    },
+    {
+      "source": "banque",
+      "target": "fonds",
+      "relation": "related_concept",
+      "weight": 0.8166036605834961
+    },
+    {
+      "source": "banque",
+      "target": "portefeuilles bancaires",
+      "relation": "related_concept",
+      "weight": 0.8684119582176208
+    },
+    {
+      "source": "banque",
+      "target": "établissements financiers",
+      "relation": "related_concept",
+      "weight": 0.8570576906204224
+    },
+    {
+      "source": "taux boosté",
+      "target": "s_1",
+      "relation": "appears_in"
+    },
+    {
+      "source": "taux boosté",
+      "target": "desk taux",
+      "relation": "related_concept",
+      "weight": 0.8092488050460815
+    },
+    {
+      "source": "4%",
+      "target": "s_1",
+      "relation": "appears_in"
+    },
+    {
+      "source": "4%",
+      "target": "s_14",
+      "relation": "appears_in"
+    },
+    {
+      "source": "4%",
+      "target": "taux boosté",
+      "relation": "RELATED"
+    },
+    {
+      "source": "4%",
+      "target": "banque",
+      "relation": "RELATED"
+    },
+    {
+      "source": "4%",
+      "target": "8%",
+      "relation": "RELATED"
+    },
+    {
+      "source": "4%",
+      "target": "le conseil d'administration",
+      "relation": "RELATED"
+    },
+    {
+      "source": "4%",
+      "target": "npl",
+      "relation": "RELATED"
+    },
+    {
+      "source": "4%",
+      "target": "0,5%",
+      "relation": "related_concept",
+      "weight": 0.8175420165061951
+    },
+    {
+      "source": "4%",
+      "target": "15%",
+      "relation": "related_concept",
+      "weight": 0.8161287903785706
+    },
+    {
+      "source": "le crédit agricole",
+      "target": "s_2",
+      "relation": "appears_in"
+    },
+    {
+      "source": "le crédit agricole",
+      "target": "unités de compte",
+      "relation": "RELATED"
+    },
+    {
+      "source": "fonds euros",
+      "target": "s_2",
+      "relation": "appears_in"
+    },
+    {
+      "source": "fonds euros",
+      "target": "unités de compte",
+      "relation": "RELATED"
+    },
+    {
+      "source": "fonds euros",
+      "target": "le crédit agricole",
+      "relation": "RELATED"
+    },
+    {
+      "source": "fonds euros",
+      "target": "fonds",
+      "relation": "related_concept",
+      "weight": 0.8621009588241577
+    },
+    {
+      "source": "unités de compte",
+      "target": "s_2",
+      "relation": "appears_in"
+    },
+    {
+      "source": "unités de compte",
+      "target": "comptes dormants",
+      "relation": "related_concept",
+      "weight": 0.8088542222976685
+    },
+    {
+      "source": "la banque postale",
+      "target": "s_3",
+      "relation": "appears_in"
+    },
+    {
+      "source": "la banque postale",
+      "target": "étudiants boursiers",
+      "relation": "RELATED"
+    },
+    {
+      "source": "étudiants boursiers",
+      "target": "s_3",
+      "relation": "appears_in"
+    },
+    {
+      "source": "ing direct",
+      "target": "s_4",
+      "relation": "appears_in"
+    },
+    {
+      "source": "boursorama",
+      "target": "s_5",
+      "relation": "appears_in"
+    },
+    {
+      "source": "0,5%",
+      "target": "s_5",
+      "relation": "appears_in"
+    },
+    {
+      "source": "0,5%",
+      "target": "boursorama",
+      "relation": "RELATED"
+    },
+    {
+      "source": "0,5%",
+      "target": "15%",
+      "relation": "related_concept",
+      "weight": 0.8206425309181213
+    },
+    {
+      "source": "lcl",
+      "target": "s_6",
+      "relation": "appears_in"
+    },
+    {
+      "source": "hello bank",
+      "target": "s_7",
+      "relation": "appears_in"
+    },
+    {
+      "source": "1500 euros",
+      "target": "s_7",
+      "relation": "appears_in"
+    },
+    {
+      "source": "1500 euros",
+      "target": "s_16",
+      "relation": "appears_in"
+    },
+    {
+      "source": "1500 euros",
+      "target": "s_18",
+      "relation": "appears_in"
+    },
+    {
+      "source": "1500 euros",
+      "target": "hello bank",
+      "relation": "RELATED"
+    },
+    {
+      "source": "1500 euros",
+      "target": "jean dupont",
+      "relation": "RELATED"
+    },
+    {
+      "source": "1500 euros",
+      "target": "insatisfaction",
+      "relation": "RELATED"
+    },
+    {
+      "source": "1500 euros",
+      "target": "marie laurent",
+      "relation": "RELATED"
+    },
+    {
+      "source": "1500 euros",
+      "target": "prêt personnel",
+      "relation": "RELATED"
+    },
+    {
+      "source": "1500 euros",
+      "target": "18 millions d'euros",
+      "relation": "related_concept",
+      "weight": 0.8119383454322815
+    },
+    {
+      "source": "le comité de risque",
+      "target": "s_8",
+      "relation": "appears_in"
+    },
+    {
+      "source": "le comité de risque",
+      "target": "risque",
+      "relation": "RELATED"
+    },
+    {
+      "source": "le comité de risque",
+      "target": "le comité d'investissement",
+      "relation": "related_concept",
+      "weight": 0.8168805837631226
+    },
+    {
+      "source": "exposition excessive",
+      "target": "s_8",
+      "relation": "appears_in"
+    },
+    {
+      "source": "exposition excessive",
+      "target": "le comité de risque",
+      "relation": "RELATED"
+    },
+    {
+      "source": "exposition excessive",
+      "target": "risque",
+      "relation": "RELATED"
+    },
+    {
+      "source": "risque",
+      "target": "s_8",
+      "relation": "appears_in"
+    },
+    {
+      "source": "risque",
+      "target": "s_27",
+      "relation": "appears_in"
+    },
+    {
+      "source": "risque",
+      "target": "s_38",
+      "relation": "appears_in"
+    },
+    {
+      "source": "risque",
+      "target": "taux d'intérêt",
+      "relation": "RELATED"
+    },
+    {
+      "source": "la direction compliance",
+      "target": "s_9",
+      "relation": "appears_in"
+    },
+    {
+      "source": "kyc",
+      "target": "s_9",
+      "relation": "appears_in"
+    },
+    {
+      "source": "kyc",
+      "target": "la direction compliance",
+      "relation": "RELATED"
+    },
+    {
+      "source": "seuil réglementaire",
+      "target": "s_10",
+      "relation": "appears_in"
+    },
+    {
+      "source": "100%",
+      "target": "s_10",
+      "relation": "appears_in"
+    },
+    {
+      "source": "100%",
+      "target": "seuil réglementaire",
+      "relation": "RELATED"
+    },
+    {
+      "source": "100%",
+      "target": "banque",
+      "relation": "RELATED"
+    },
+    {
+      "source": "le département aml",
+      "target": "s_12",
+      "relation": "appears_in"
+    },
+    {
+      "source": "la filiale luxembourgeoise",
+      "target": "s_13",
+      "relation": "appears_in"
+    },
+    {
+      "source": "fatca",
+      "target": "s_13",
+      "relation": "appears_in"
+    },
+    {
+      "source": "fatca",
+      "target": "irs américain",
+      "relation": "RELATED"
+    },
+    {
+      "source": "fatca",
+      "target": "la filiale luxembourgeoise",
+      "relation": "RELATED"
+    },
+    {
+      "source": "irs américain",
+      "target": "s_13",
+      "relation": "appears_in"
+    },
+    {
+      "source": "irs américain",
+      "target": "la filiale luxembourgeoise",
+      "relation": "RELATED"
+    },
+    {
+      "source": "le conseil d'administration",
+      "target": "s_14",
+      "relation": "appears_in"
+    },
+    {
+      "source": "le conseil d'administration",
+      "target": "npl",
+      "relation": "RELATED"
+    },
+    {
+      "source": "npl",
+      "target": "s_14",
+      "relation": "appears_in"
+    },
+    {
+      "source": "npl",
+      "target": "nps",
+      "relation": "related_concept",
+      "weight": 0.8713715076446533
+    },
+    {
+      "source": "contrôles de second niveau",
+      "target": "s_15",
+      "relation": "appears_in"
+    },
+    {
+      "source": "jean dupont",
+      "target": "s_16",
+      "relation": "appears_in"
+    },
+    {
+      "source": "jean dupont",
+      "target": "marie laurent",
+      "relation": "related_concept",
+      "weight": 0.8518995642662048
+    },
+    {
+      "source": "insatisfaction",
+      "target": "s_16",
+      "relation": "appears_in"
+    },
+    {
+      "source": "insatisfaction",
+      "target": "jean dupont",
+      "relation": "RELATED"
+    },
+    {
+      "source": "marie laurent",
+      "target": "s_18",
+      "relation": "appears_in"
+    },
+    {
+      "source": "marie laurent",
+      "target": "prêt personnel",
+      "relation": "RELATED"
+    },
+    {
+      "source": "prêt personnel",
+      "target": "s_18",
+      "relation": "appears_in"
+    },
+    {
+      "source": "taux d'attrition",
+      "target": "s_19",
+      "relation": "appears_in"
+    },
+    {
+      "source": "les clients",
+      "target": "s_20",
+      "relation": "appears_in"
+    },
+    {
+      "source": "les clients",
+      "target": "clients",
+      "relation": "related_concept",
+      "weight": 0.8654077053070068
+    },
+    {
+      "source": "2,3 millions d'euros",
+      "target": "s_20",
+      "relation": "appears_in"
+    },
+    {
+      "source": "2,3 millions d'euros",
+      "target": "s_30",
+      "relation": "appears_in"
+    },
+    {
+      "source": "2,3 millions d'euros",
+      "target": "les clients",
+      "relation": "RELATED"
+    },
+    {
+      "source": "2,3 millions d'euros",
+      "target": "banque",
+      "relation": "RELATED"
+    },
+    {
+      "source": "2,3 millions d'euros",
+      "target": "perte de mark-to-market",
+      "relation": "RELATED"
+    },
+    {
+      "source": "2,3 millions d'euros",
+      "target": "18 millions d'euros",
+      "relation": "related_concept",
+      "weight": 0.8541199564933777
+    },
+    {
+      "source": "ahmed benali",
+      "target": "s_21",
+      "relation": "appears_in"
+    },
+    {
+      "source": "nps",
+      "target": "s_22",
+      "relation": "appears_in"
+    },
+    {
+      "source": "clients",
+      "target": "s_23",
+      "relation": "appears_in"
+    },
+    {
+      "source": "18 millions d'euros",
+      "target": "s_24",
+      "relation": "appears_in"
+    },
+    {
+      "source": "18 millions d'euros",
+      "target": "s_33",
+      "relation": "appears_in"
+    },
+    {
+      "source": "18 millions d'euros",
+      "target": "s_34",
+      "relation": "appears_in"
+    },
+    {
+      "source": "18 millions d'euros",
+      "target": "s_42",
+      "relation": "appears_in"
+    },
+    {
+      "source": "18 millions d'euros",
+      "target": "banque",
+      "relation": "RELATED"
+    },
+    {
+      "source": "18 millions d'euros",
+      "target": "retraités",
+      "relation": "RELATED"
+    },
+    {
+      "source": "18 millions d'euros",
+      "target": "quinze faux conseillers bancaires",
+      "relation": "RELATED"
+    },
+    {
+      "source": "18 millions d'euros",
+      "target": "fraude",
+      "relation": "RELATED"
+    },
+    {
+      "source": "18 millions d'euros",
+      "target": "un trader",
+      "relation": "RELATED"
+    },
+    {
+      "source": "desk taux",
+      "target": "s_25",
+      "relation": "appears_in"
+    },
+    {
+      "source": "desk taux",
+      "target": "oat françaises",
+      "relation": "RELATED"
+    },
+    {
+      "source": "desk taux",
+      "target": "taux d'intérêt",
+      "relation": "related_concept",
+      "weight": 0.8442704081535339
+    },
+    {
+      "source": "oat françaises",
+      "target": "s_25",
+      "relation": "appears_in"
+    },
+    {
+      "source": "bce",
+      "target": "s_25",
+      "relation": "appears_in"
+    },
+    {
+      "source": "bce",
+      "target": "desk taux",
+      "relation": "RELATED"
+    },
+    {
+      "source": "bce",
+      "target": "oat françaises",
+      "relation": "RELATED"
+    },
+    {
+      "source": "cac 40",
+      "target": "s_26",
+      "relation": "appears_in"
+    },
+    {
+      "source": "taux d'intérêt",
+      "target": "s_27",
+      "relation": "appears_in"
+    },
+    {
+      "source": "clo",
+      "target": "s_28",
+      "relation": "appears_in"
+    },
+    {
+      "source": "15%",
+      "target": "s_28",
+      "relation": "appears_in"
+    },
+    {
+      "source": "15%",
+      "target": "clo",
+      "relation": "RELATED"
+    },
+    {
+      "source": "s&p 500",
+      "target": "s_29",
+      "relation": "appears_in"
+    },
+    {
+      "source": "perte de mark-to-market",
+      "target": "s_30",
+      "relation": "appears_in"
+    },
+    {
+      "source": "le comité d'investissement",
+      "target": "s_31",
+      "relation": "appears_in"
+    },
+    {
+      "source": "une cyberattaque",
+      "target": "s_32",
+      "relation": "appears_in"
+    },
+    {
+      "source": "système de paiements interbancaires",
+      "target": "s_32",
+      "relation": "appears_in"
+    },
+    {
+      "source": "système de paiements interbancaires",
+      "target": "une cyberattaque",
+      "relation": "RELATED"
+    },
+    {
+      "source": "quinze faux conseillers bancaires",
+      "target": "s_33",
+      "relation": "appears_in"
+    },
+    {
+      "source": "quinze faux conseillers bancaires",
+      "target": "retraités",
+      "relation": "RELATED"
+    },
+    {
+      "source": "fraude",
+      "target": "s_33",
+      "relation": "appears_in"
+    },
+    {
+      "source": "fraude",
+      "target": "retraités",
+      "relation": "RELATED"
+    },
+    {
+      "source": "fraude",
+      "target": "quinze faux conseillers bancaires",
+      "relation": "RELATED"
+    },
+    {
+      "source": "retraités",
+      "target": "s_33",
+      "relation": "appears_in"
+    },
+    {
+      "source": "un trader",
+      "target": "s_34",
+      "relation": "appears_in"
+    },
+    {
+      "source": "une faille",
+      "target": "s_35",
+      "relation": "appears_in"
+    },
+    {
+      "source": "un réseau de mule financière",
+      "target": "s_36",
+      "relation": "appears_in"
+    },
+    {
+      "source": "comptes dormants",
+      "target": "s_36",
+      "relation": "appears_in"
+    },
+    {
+      "source": "comptes dormants",
+      "target": "un réseau de mule financière",
+      "relation": "RELATED"
+    },
+    {
+      "source": "comptes dormants",
+      "target": "trafic de stupéfiants",
+      "relation": "RELATED"
+    },
+    {
+      "source": "comptes dormants",
+      "target": "fonds",
+      "relation": "RELATED"
+    },
+    {
+      "source": "fonds",
+      "target": "s_36",
+      "relation": "appears_in"
+    },
+    {
+      "source": "fonds",
+      "target": "un réseau de mule financière",
+      "relation": "RELATED"
+    },
+    {
+      "source": "fonds",
+      "target": "trafic de stupéfiants",
+      "relation": "RELATED"
+    },
+    {
+      "source": "fonds",
+      "target": "portefeuilles bancaires",
+      "relation": "related_concept",
+      "weight": 0.8577515482902527
+    },
+    {
+      "source": "fonds",
+      "target": "établissements financiers",
+      "relation": "related_concept",
+      "weight": 0.8419165015220642
+    },
+    {
+      "source": "trafic de stupéfiants",
+      "target": "s_36",
+      "relation": "appears_in"
+    },
+    {
+      "source": "trafic de stupéfiants",
+      "target": "un réseau de mule financière",
+      "relation": "RELATED"
+    },
+    {
+      "source": "le système de scoring antifraude",
+      "target": "s_37",
+      "relation": "appears_in"
+    },
+    {
+      "source": "bâle iv",
+      "target": "s_38",
+      "relation": "appears_in"
+    },
+    {
+      "source": "mifid ii",
+      "target": "s_39",
+      "relation": "appears_in"
+    },
+    {
+      "source": "eba",
+      "target": "s_40",
+      "relation": "appears_in"
+    },
+    {
+      "source": "esg",
+      "target": "s_40",
+      "relation": "appears_in"
+    },
+    {
+      "source": "portefeuilles bancaires",
+      "target": "s_40",
+      "relation": "appears_in"
+    },
+    {
+      "source": "portefeuilles bancaires",
+      "target": "établissements financiers",
+      "relation": "related_concept",
+      "weight": 0.8543003797531128
+    },
+    {
+      "source": "le règlement dora",
+      "target": "s_41",
+      "relation": "appears_in"
+    },
+    {
+      "source": "établissements financiers",
+      "target": "s_41",
+      "relation": "appears_in"
+    },
+    {
+      "source": "la dgsf",
+      "target": "s_42",
+      "relation": "appears_in"
+    },
+    {
+      "source": "manquements",
+      "target": "s_42",
+      "relation": "appears_in"
+    },
+    {
+      "source": "ifrs 9",
+      "target": "s_43",
+      "relation": "appears_in"
+    },
+    {
+      "source": "pertes de crédit",
+      "target": "s_43",
+      "relation": "appears_in"
+    }
+  ]
+}
